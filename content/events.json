@@ -8,6 +8,78 @@
 
   "events": [
     {
+      "id": "2027-03-23",
+      "date": "2027-03-23",
+      "timeStart": "18:30",
+      "timeTalk": "19:20",
+      "timeEnd": "21:00",
+      "type": "regular",
+      "banner": "evt-2027-03-23",
+      "fbUrl": "https://www.facebook.com/share/18xToN4Gc8/",
+      "speaker": { "zh": "陳良基", "en": "陳良基", "ja": "陳良基" },
+      "speakerTitle": {
+        "zh": "前科技部部長・台大電機工程學系名譽教授",
+        "en": "Former Minister of Science and Technology · Professor Emeritus, Dept. of Electrical Engineering, NTU",
+        "ja": "元科学技術部部長・国立台湾大学電気工学系名誉教授"
+      },
+      "title": {
+        "zh": "化夢想為行動的初心",
+        "en": "From Dream to Action: The Original Intent",
+        "ja": "夢を行動へ——変革への初心"
+      },
+      "summary": {
+        "zh": "從學術研究、創新創業到國家科技政策，前科技部部長陳良基將分享他「以終為始」的創新實踐與人生初心，以及如何讓長期的累積成為改變的力量。",
+        "en": "From academic research and entrepreneurship to national science policy, former Minister of Science and Technology Chen Liang-Gee shares his \"begin with the end in mind\" approach to innovation, and how decades of accumulation can become a force for change.",
+        "ja": "学術研究・起業支援から国家の科学技術政策まで、元科学技術部部長の陳良基氏が「終わりから始める」イノベーションの実践と人生の初心、そして長年の積み重ねが変化の力となる道筋を語ります。"
+      },
+      "points": {
+        "zh": ["秉持「書生報國」理念勇闖政壇，為何始終將人才培育放在首位？", "2017年，如何將台積電先進製程留在台灣，又讓台灣領先邁向AI時代？", "以「小國大戰略」的思維，如何布局AI、太空、人文科技與科技創新？"],
+        "en": ["Entering politics with the \"scholar serving the nation\" ideal — why put talent development first?", "In 2017, how did he help keep TSMC's advanced process in Taiwan and lead the nation into the AI era?", "Using a \"small nation, big strategy\" mindset — how to map out AI, space, humanities technology, and tech innovation?"],
+        "ja": ["「書生報国」の理念で政界に踏み込み、なぜ常に人材育成を最優先にしたのか？", "2017年、TSMCの先端プロセスを台湾に留め、台湾をAI時代の最先端に導いた方法とは？", "「小国大戦略」の思考で、AI・宇宙・人文科技・技術革新をどのように布局したか？"]
+      },
+      "body": {
+        "zh": ["陳良基在台大成立創意創業學程，協助近百件技術移轉及兩家新創公司上市，被業界譽為「技轉王」。後來秉持「書生報國」的理念走入政壇，從人才培育、產業發展到國家科技布局，積極為台灣開創新的機會。", "2026年出版《只有累積，才有奇蹟》，回顧一路走來的創新突破之道。"],
+        "en": ["Prof. Chen established the Innovation and Entrepreneurship Program at NTU, facilitated nearly a hundred technology transfers, and helped two start-ups go public, earning the industry nickname \"King of Tech Transfer.\" He then entered politics guided by the belief that scholars should serve the nation, actively creating new opportunities for Taiwan through talent cultivation, industrial development, and national science and technology strategy.", "His 2026 book Only Accumulation Leads to Miracles looks back on a lifetime of innovation breakthroughs."],
+        "ja": ["陳良基氏は台湾大学に創意起業学程を設立し、約100件の技術移転と2社のスタートアップ上場を支援し、業界から「技術移転の王」と称されました。その後、「書生報国」の理念を胸に政界へ進み、人材育成・産業発展・国家科学技術戦略を通じて台湾の新たな機会を積極的に切り開いてきました。", "2026年に出版した『只有累積，才有奇蹟（積み重ねてこそ奇跡は生まれる）』では、これまでのイノベーション突破の道のりを振り返っています。"]
+      }
+    },
+    {
+      "id": "2027-01-26",
+      "date": "2027-01-26",
+      "timeStart": "18:30",
+      "timeTalk": "19:20",
+      "timeEnd": "21:00",
+      "type": "regular",
+      "banner": "evt-2027-01-26",
+      "fbUrl": "https://www.facebook.com/share/1BprC2siKq/",
+      "speaker": { "zh": "李姝慧 Sandra", "en": "李姝慧 Sandra", "ja": "李姝慧 Sandra" },
+      "speakerTitle": {
+        "zh": "《錦雲宴》作者・臺灣罐頭料理研究所研究員",
+        "en": "Author of Jin Yun Feast · Research Fellow, Taiwan Canned Food Cuisine Research Institute",
+        "ja": "『錦雲宴』著者・台湾缶詰料理研究所研究員"
+      },
+      "title": {
+        "zh": "錦雲宴——解析臺灣飲食的款待哲學",
+        "en": "Jin Yun Feast: Decoding Taiwan's Culinary Hospitality",
+        "ja": "錦雲宴——台湾の食が紡ぐ款待の哲学"
+      },
+      "summary": {
+        "zh": "農曆年前，以臺灣家宴的滋味感受「款待」的真諦。《錦雲宴》作者李姝慧 Sandra 將分享一道家常菜如何成為頂級餐宴上的佳餚，以及家族情感如何透過料理傳承。",
+        "en": "Before the Lunar New Year, discover the true meaning of hospitality through the flavors of a Taiwanese family feast. Sandra Li, author of Jin Yun Feast, shares how a simple home dish becomes a top-tier banquet centerpiece, and how family bonds are passed down through each dish.",
+        "ja": "旧正月前、台湾家庭料理の味わいで「款待（おもてなし）」の真髄を体感します。『錦雲宴』著者の李姝慧 Sandra が、家庭の一品がどのように高級宴席の料理へと昇華するか、そして家族の絆が料理を通じていかに受け継がれるかを語ります。"
+      },
+      "points": {
+        "zh": ["認識 Sandra 與《錦雲宴》", "從專業視角探索家之味變身頂級餐宴的幕後秘辛", "在她的故事裡體會以愛傳家的魅力"],
+        "en": ["Meet Sandra and her book Jin Yun Feast", "Explore how homestyle flavors become top-tier banquet cuisine, from a professional's perspective", "Experience the magic of passing love down through food"],
+        "ja": ["Sandra と『錦雲宴』について知る", "家庭の味が高級宴席料理に変わる舞台裏を専門家の視点で探る", "料理を通じて愛を伝える魅力をストーリーの中で体感する"]
+      },
+      "body": {
+        "zh": ["一道家常菜，如何成為頂級餐宴上的佳餚？一桌臺灣料理，又承載了多少家庭記憶與人情世故？", "本次例會邀請《錦雲宴》作者李姝慧 Sandra，她是專業的餐飲工作者，不僅有一手做菜的好功夫，也是罐頭料理魔術師。她將從自家的飲食故事出發，與我們分享臺灣的款待哲學，以及家族情感如何透過一道道料理傳承。"],
+        "en": ["How does a simple home dish become a star at a premier banquet? How much family memory and human warmth does a Taiwanese table carry?", "This meeting welcomes Sandra Li, author of Jin Yun Feast and a professional in the culinary world — skilled in the kitchen and known for her wizardry with canned ingredients. Starting from her own family's food stories, she will share Taiwan's philosophy of hospitality and how family bonds are passed down through each dish."],
+        "ja": ["家庭の一品は、どのようにして最高の宴席料理になるのでしょうか？台湾料理の一卓には、どれほどの家族の記憶と人情が込められているのでしょうか？", "今回の卓話では、『錦雲宴』著者の李姝慧 Sandra をお招きします。料理のプロフェッショナルであり、缶詰料理のマジシャンとしても知られる彼女が、自らの家族の食の物語から出発し、台湾の款待（おもてなし）の哲学と、家族の絆が料理を通じていかに受け継がれるかを語ります。"]
+      }
+    },
+    {
       "id": "2027-01-12",
       "date": "2027-01-12",
       "timeStart": "18:30",
