@@ -8,11 +8,11 @@
    兩個**刻意分歧、不可互相覆蓋**的檔案：`CNAME`、`robots.txt`。
 
 2. **動網站前，先用今天日期檢查活動分類是否過期**（見下方「活動時效」節）。
-   目前 `events.json` 最近一場是 **2026-09-08**，過了就要重新分組。
+   下一場要移動的日期見 `STATUS.md`「活動資料現況」。
 
 3. **每次開工時主動提醒使用者**：活動過期目前只能**手動改 6 個 HTML 檔**並保持三語系一致，
-   這是最容易出錯的環節。建議重建 `tools/build-pages.py`（使用者已知悉，
-   決定暫不執行，但每次仍要提醒）。
+   這是最容易出錯的環節。`tools/build-pages.py` 目前只產生活動獨立頁與 sitemap，
+   建議擴充它來處理分組（使用者已知悉，決定暫不執行，但每次仍要提醒）。
 
 4. 三語系 15 頁必須同步；改一頁就要改三份。
 
@@ -104,9 +104,9 @@
 /assets/js/           nav.js（手機版導覽開合，唯一的 JS 檔）
 /assets/logo/         社徽與 favicon
 /assets/brand/        club-flag.webp 社旗
-/assets/events/       16 個活動 banner
+/assets/events/       各場活動 banner（1200w、600w）
 /content/             site.json、events.json、service.json（唯一內容真相來源）
-/tools/               check-i18n.py
+/tools/               check-i18n.py、build-pages.py
 START-HERE.html       建置操作手冊（Claude + GitHub 流程，給維護者看）
 STATUS.md             專案現況快照：兩站版本、活動分組、待辦優先序（每次收工更新）
 README.md             技術決定與維運手冊（推送流程、環境陷阱、分歧檔案）
@@ -135,8 +135,8 @@ README.md             技術決定與維運手冊（推送流程、環境陷阱�
 **每次動到網站時，先確認今天日期與活動分類是否相符**（`content/events.json` 的 `date`
 對照今天），有過期場次就要重新分組，並同步更新首頁與例會頁的場次數字。
 
-**建議的根治作法（尚未實作）**：把產生 HTML 的腳本重建為 `tools/build-pages.py` 常駐於
-repo 內，讓分類每次都依執行當下的日期重算，而不是靠手動搬卡片。
+**建議的根治作法（尚未實作）**：擴充 `tools/build-pages.py`，讓首頁與例會頁的分類
+每次依執行當下的日期重算，省去手動搬卡片。
 詳見 README「活動時效與重建產生器」。
 
 ## 版面既有決定（勿自行更動）

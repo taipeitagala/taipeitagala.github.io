@@ -291,7 +291,8 @@ GitHub 會自動依 `CNAME` 檔套用網域。若要改其他 Pages 設定，需
 
 ### `tools/build-pages.py` 現況（2026-10-04 重建、2026-11-14 擴充）
 
-腳本已納入版控，可產生**例會獨立頁**（三語系 × N 場）。
+腳本已納入版控，可產生**例會獨立頁**（三語系 × N 場），並把 `sitemap.xml` 缺少的
+活動頁補上（既有項目不動）。新增場次時要先在腳本的 `SLUGS`、`MEETING_NUMBERS` 登記。
 
 ```bash
 python tools/build-pages.py           # 只建缺少的頁面

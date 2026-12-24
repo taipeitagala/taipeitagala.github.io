@@ -1,19 +1,23 @@
 # 專案現況
 
-> 最後更新：**2026-12-24**（本機專案資料夾已搬至 `C:\Project\Tagala-Web`）
+> 最後更新：**2026-12-25**（本機專案資料夾：`C:\Project\Tagala-Web`）
 > 這份是「現在走到哪」的快照，每次收工更新。
 > 設計規則見 `CLAUDE.md`，技術決定與維運步驟見 `README.md`。
 
-## 兩站目前版本
+## 兩站版本與推送
 
-| | commit | 網址 |
+| | remote | 網址 |
 |---|---|---|
-| 開發站 | 待 commit（本次作業）| `taipei-tagala-web.github.io`（擋搜尋引擎） |
-| 正式站 | `b917617`（待更新） | `tagala.org.tw`（正式對外） |
+| 開發站 | `origin` | `taipei-tagala-web.github.io`（擋搜尋引擎） |
+| 正式站 | `official` | `tagala.org.tw`（正式對外） |
 
 兩站內容一致，**只有 `CNAME` 與 `robots.txt` 刻意分歧**。
-備份站推送指令：`git push origin sync-backup:main --force`（待使用者執行）。
-推正式站必須 cherry-pick，見 `README.md`「維運手冊 → 推送到正式站」。
+目前版本用 `git fetch` 後以 `git log official/main -1`、`git log origin/main -1` 查。
+另一位管理員會直接 commit 正式站，動手前先 `git fetch official`。
+
+- 備份站：`git push origin sync-backup:main`
+- 正式站：必須 cherry-pick，見 `README.md`「維運手冊 → 推送到正式站」
+- 推送需使用 GitHub 帳號 `Taipei-Tagala-Web`，其他帳號會回 403
 
 ## 活動資料現況
 
@@ -77,16 +81,19 @@
 - **推送到正式站**（`fe77279`）
 - **備份站 sync-backup branch 建立**（`f481560`，已 push）
 
+## 已完成（2026-12-25）
+
+- `sitemap.xml` 補上 234、236、237、241 的獨立頁（共 12 頁，總計 66 筆）
+- `tools/build-pages.py` 執行時會自動補齊 sitemap 缺少的活動頁
+- 更新 `STATUS.md`、`CLAUDE.md`、`README.md` 的過時內容
+
 ## 待辦（依優先序）
 
-1. **`404.html` 尚未建立** — `CLAUDE.md` 的檔案結構有列，但檔案不存在（進行中）
-
-2. **過往活動 7 筆的日期與標題** — 待社方提供資料，我方無法自行補（使用者已知悉，等社方整理後另行處理）
-
-3. **`service.json` 的 `areasOfFocus` 對照** — 標了 `_verify`，待社內確認
-
-5. **`site.json` 中標 `_verify` 的英日文** — 圖片 alt、按鈕文字、欄位標籤、入社洽詢說明、
-   各頁 SEO 描述，皆為建站時補寫，需母語人士確認
+1. **241 次的次別待確認**：2/9 落在農曆年假期間，若停開，3/23 應為第 240 次
+2. **過往活動 7 筆的日期與標題**：待社方提供資料（使用者已知悉）
+3. **`service.json` 的 `areasOfFocus` 對照**：標了 `_verify`，待社內確認
+4. **`site.json` 的 2 處 `_verify`**：圖片替代文字（en/ja）、facebook 與 join 段落文案
+5. **首頁與例會頁的近期／過往分組仍需手動**（使用者已知悉，暫緩）
 
 ## 已確認的決定（勿再提問）
 

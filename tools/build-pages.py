@@ -552,6 +552,38 @@ def generate_page(ev, lang):
     return doc
 
 
+def update_sitemap():
+    """只補上 sitemap.xml 缺少的活動頁，既有項目不動。"""
+    path = BASE / 'sitemap.xml'
+    with open(path, encoding='utf-8', newline='') as f:
+        xml = f.read()
+    nl = '\r\n' if '\r\n' in xml else '\n'
+    today = datetime.today().strftime('%Y-%m-%d')
+    blocks = []
+
+    for ev in sorted(DATA['events'], key=lambda e: e['id']):
+        if ev['id'] not in SLUGS:
+            continue
+        tail = f"meetings/{ev['id'][:4]}/{SLUGS[ev['id']]}/"
+        urls = {l: f'https://tagala.org.tw/{LANG_DIR[l]}/{tail}' for l in ['zh', 'en', 'ja']}
+        alternates = [f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[l]}" href="{urls[l]}"/>'
+                      for l in ['zh', 'en', 'ja']]
+        alternates.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{urls["zh"]}"/>')
+
+        for lang in ['zh', 'en', 'ja']:
+            if f'<loc>{urls[lang]}</loc>' in xml:
+                continue
+            blocks.append(nl.join(['  <url>', f'    <loc>{urls[lang]}</loc>', *alternates,
+                                   f'    <lastmod>{today}</lastmod>', '    <priority>0.8</priority>',
+                                   '  </url>']) + nl)
+
+    if blocks:
+        xml = xml.replace('</urlset>', ''.join(blocks) + '</urlset>')
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            f.write(xml)
+    print(f'sitemap.xml：新增 {len(blocks)} 筆。')
+
+
 def run(force=False):
     today = datetime.today().strftime('%Y-%m-%d')
     written = 0
@@ -583,6 +615,8 @@ def run(force=False):
     print(f'\n完成：寫入 {written} 頁，跳過 {skipped} 頁。')
     if skipped:
         print('加上 --force 可強制重寫已存在的頁面。')
+
+    update_sitemap()
 
 
 if __name__ == '__main__':
